@@ -1,0 +1,7 @@
+Papierform für den Drucker anlegen — sicherster Weg ist manuell:
+Druckdialog -> Papier/Format -> Benutzerdefinierte Form ->
+Breite 47,77 mm, Hoehe nach Wunsch (Windows-interne Formwerte in 1/100 mm:
+Breite 4777). Diese .reg-Datei enthaelt keinen Garantie-Import; sie dient nur
+als Erinnerung an die richtigen Maße.
+Windows Registry Editor Version 5.00
+; (bewusst leer - Form manuell anlegen)

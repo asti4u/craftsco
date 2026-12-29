@@ -1,0 +1,25 @@
+; craftsco-win Konfiguration  (Pfad: neben craftsco-win.py)
+[printer]
+; transport = bt   direkt per Bluetooth ab Windows 10/11  (Drucker in Windows koppeln, Python >= 3.9)
+; transport = net  ueber die Linux-Bruecke craftsco-serve.py (empfohlen, wenn der Drucker am Linux-Rechner haengt)
+; transport = serial ueber einen Bluetooth-COM-Port
+transport = bt
+
+; --- transport = bt ---
+addr = 55:55-09-00-04-0B
+channel = 1
+
+; --- transport = net (Linux-Rechner mit craftsco-serve.py) ---
+net_host = 192.168.178.121
+net_port = 9100
+
+; --- transport = serial ---
+serial_port = COM5
+serial_baud = 9600
+
+; Ausgabe-Ordner von "Microsoft Print to PDF" (dasselbe Verzeichnis wie dort eingestellt)
+watch_dir = C:\Users\asti\Documents\PrintToPDF
+
+; 0=hell, 1, 2=dunkel
+density = 2
+delete_after_print = true
